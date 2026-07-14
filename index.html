@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Task Manager</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="app-header">
+            <h1>📋 Task Manager</h1>
+            <p class="app-subtitle">Organize tasks, assign to your team, track progress</p>
+        </header>        
+        <div id="userSection">
+            <h2>Add User</h2>
+            <input type="text" id="userNameInput" placeholder="Enter user name">
+            <button id="addUserBtn">Add User</button>
+            <div id="userListDisplay"></div>
+        </div>
+        <hr>
+        <div id="taskSection">
+            <h2>Add Task</h2>
+            <input type="text" id="taskInput" placeholder="Enter task">
+            <select id="userSelect">
+            <option value="">-- Select User --</option>
+            </select>
+            <button id="addTaskBtn">Add Task</button>
+        </div>
+        <hr>
+        <div id="filterSection">
+            <h2>Filters</h2>
+            <button class="statusFilterBtn" data-filter="all">All</button>
+            <button class="statusFilterBtn" data-filter="completed">Completed</button>
+            <button class="statusFilterBtn" data-filter="pending">Pending</button>
+            <select id="userFilterSelect">
+            <option value="all">All Users</option>
+            </select>
+        </div>
+        <hr>
+        <div id="taskListSection">
+            <h2>Tasks</h2>
+            <ul id="taskList"></ul>
+        </div>
+        <hr>
+        <div id="statsSection">
+            <h2>Statistics</h2>
+            <p>Total Tasks: <span id="totalCount">0</span></p>
+            <p>Completed: <span id="completedCount">0</span></p>
+            <p>Pending: <span id="pendingCount">0</span></p>
+            <div id="userStats"></div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
